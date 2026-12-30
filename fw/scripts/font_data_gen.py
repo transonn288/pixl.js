@@ -11,6 +11,8 @@ current_dir = os.path.dirname(os.path.abspath(__file__))
 source_dirs = [
     os.path.join(current_dir, "../application/src/i18n"),
     os.path.join(current_dir, "../application/src/amiidb"),
+    os.path.join(current_dir, "../application/src/app/game"),
+    os.path.join(current_dir, "../application/src/app/player"),
 ]
 
 # Absolute path to the directory where the output file will be saved

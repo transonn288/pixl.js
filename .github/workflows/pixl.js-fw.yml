@@ -20,9 +20,9 @@ jobs:
     - name: Change Owner of Container Working Directory
       run: chown root:root .
     - name: build firmware
-      run: cd fw && make all RELEASE=1 APP_VERSION=551 BOARD=${{matrix.board}}
+      run: cd fw && make all RELEASE=1 APP_VERSION=552 BOARD=${{matrix.board}}
     - name: copy artifact
-      run: mv fw/_build/bootloader.hex . && mv fw/_build/pixljs.hex . && mv fw/_build/pixljs_all.hex . && mv fw/_build/pixjs_ota_v551.zip . && mv fw/docs/fw_readme.txt . && mv  fw/scripts/fw_update.bat .
+      run: mv fw/_build/bootloader.hex . && mv fw/_build/pixljs.hex . && mv fw/_build/pixljs_all.hex . && mv fw/_build/pixjs_ota_v552.zip . && mv fw/docs/fw_readme.txt . && mv  fw/scripts/fw_update.bat .
     - name: upload artifact
       uses: actions/upload-artifact@v4
       with:
@@ -31,6 +31,6 @@ jobs:
           bootloader.hex
           pixljs.hex
           pixljs_all.hex
-          pixjs_ota_v551.zip
+          pixjs_ota_v552.zip
           fw_readme.txt
           fw_update.bat

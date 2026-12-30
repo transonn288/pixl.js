@@ -242,6 +242,7 @@ SRC_FILES += \
   $(PROJ_DIR)/app/game/port/tiny_invaders/tiny_invaders.c \
   $(PROJ_DIR)/app/game/port/tiny_arkanoid/tiny_arkanoid.c \
   $(PROJ_DIR)/app/game/port/tiny_tris/tiny_tris.c \
+  $(PROJ_DIR)/app/game/extra_games.c \
   $(PROJ_DIR)/app/amiibolink/app_amiibolink.c \
   $(PROJ_DIR)/app/amiibolink/view/amiibolink_view.c \
   $(PROJ_DIR)/app/amiibolink/scene/amiibolink_scene.c \

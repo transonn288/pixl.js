@@ -14,6 +14,7 @@
 #include "tiny_invaders.h"
 #include "tiny_lander.h"
 #include "tiny_tris.h"
+#include "extra_games.h"
 #include "i18n/language.h"
 
 #define ICON_FOLDER 0xe1d6
@@ -49,6 +50,14 @@ static int game_scene_game_list_list_item_cmp(const mui_list_item_t *p_item_a, c
 static void game_scene_game_list_reload_folders(app_game_t *app) {
     mui_list_view_clear_items(app->p_list_view);
     mui_list_view_add_item(app->p_list_view, ICON_HOME, _T(MAIN_MENU), (void *)-1);
+    mui_list_view_add_item(app->p_list_view, ICON_FILE, "Khủng long", game_dino_run);
+    mui_list_view_add_item(app->p_list_view, ICON_FILE, "Flappy Bird", game_flappy_run);
+    mui_list_view_add_item(app->p_list_view, ICON_FILE, "Rắn săn mồi", game_snake_run);
+    mui_list_view_add_item(app->p_list_view, ICON_FILE, "Đua xe", game_racing_run);
+    mui_list_view_add_item(app->p_list_view, ICON_FILE, "Bóng bàn", game_pong_run);
+    mui_list_view_add_item(app->p_list_view, ICON_FILE, "Né thiên thạch", game_meteor_run);
+    mui_list_view_add_item(app->p_list_view, ICON_FILE, "Nhảy bậc", game_doodle_run);
+    mui_list_view_add_item(app->p_list_view, ICON_FILE, "Hứng sao", game_catcher_run);
     mui_list_view_add_item(app->p_list_view, ICON_FILE, _T(APP_GAME_TINY_LANDER), tiny_lander_run);
     mui_list_view_add_item(app->p_list_view, ICON_FILE, _T(APP_GAME_TINY_INVADERS) , tiny_invaders_run);
     mui_list_view_add_item(app->p_list_view, ICON_FILE, _T(APP_GAME_TINY_ARKANOID), tiny_arkanoid_run);
