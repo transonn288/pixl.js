@@ -5,12 +5,14 @@
 #include <stdio.h>
 #include <string.h>
 
-#include "driver.h"
+#include "port/common/driver.h"
 #include "mui_core.h"
 #include "mui_u8g2.h"
 #include "nrf_delay.h"
 #include "nrf_pwr_mgmt.h"
 #include "u8g2.h"
+
+extern const uint8_t u8g2_font_wqy12_t_gb2312a[];
 
 // Common helpers for all 8 extra 3-button u8g2 games
 static u8g2_t *eg_begin(void) {
