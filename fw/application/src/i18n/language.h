@@ -25,7 +25,6 @@ typedef enum {
     LANGUAGE_IT_IT,
     LANGUAGE_RU_RU,
     LANGUAGE_PL_PL,
-    LANGUAGE_SV_SE,
     LANGUAGE_VI_VN,
     LANGUAGE_COUNT
 } Language;
@@ -44,7 +43,6 @@ extern const char* lang_pt_PT[_L_COUNT];
 extern const char* lang_it_IT[_L_COUNT];
 extern const char* lang_ru_RU[_L_COUNT];
 extern const char* lang_pl_PL[_L_COUNT];
-extern const char* lang_sv_SE[_L_COUNT];
 extern const char* lang_vi_VN[_L_COUNT];
 
 // 获取字符串的函数 (Get language string function)
